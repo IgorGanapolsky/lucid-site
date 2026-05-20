@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Lucid — AI Live Captions for Smart Glasses & XR</title>
+  <meta name="description" content="Professional-grade real-time captions and translation for the deaf and hard-of-hearing. Low-latency, heads-up accessibility for Android XR and smart glasses." />
+  <meta name="keywords" content="live captions, smart glasses, accessibility, deaf, hard of hearing, translation, android xr, augmented reality, ADA compliance, transcripts" />
+  <style>
+    :root {
+      --bg: #050505;
+      --fg: #ffffff;
+      --muted: #b8b8b8;
+      --accent: #6fb1ff;
+      --panel: rgba(255,255,255,0.06);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { background: var(--bg); color: var(--fg); font-family: -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', sans-serif; -webkit-font-smoothing: antialiased; }
+    a { color: var(--accent); text-decoration: none; }
+    .wrap { max-width: 980px; margin: 0 auto; padding: 64px 24px 96px; }
+    nav { display:flex; justify-content:space-between; align-items:center; margin-bottom: 96px; }
+    .logo { font-weight: 800; letter-spacing: -0.02em; font-size: 22px; }
+    .nav-cta { padding: 10px 18px; border: 1px solid rgba(255,255,255,0.15); border-radius: 999px; font-size: 14px; }
+    h1 { font-size: clamp(40px, 8vw, 84px); line-height: 1.02; letter-spacing: -0.03em; font-weight: 800; }
+    h1 em { font-style: normal; color: var(--accent); }
+    .lede { color: var(--muted); font-size: 22px; line-height: 1.45; margin-top: 24px; max-width: 720px; }
+    .cta-row { display:flex; gap: 12px; margin-top: 40px; flex-wrap: wrap; }
+    .btn { padding: 16px 24px; border-radius: 999px; font-weight: 600; font-size: 16px; display:inline-block; }
+    .btn-primary { background: var(--accent); color: #000; }
+    .btn-ghost { border: 1px solid rgba(255,255,255,0.2); color: var(--fg); }
+    section { margin-top: 96px; }
+    h2 { font-size: 36px; letter-spacing: -0.02em; font-weight: 700; margin-bottom: 24px; }
+    .features { display:grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+    .feature { background: var(--panel); padding: 28px; border-radius: 16px; }
+    .feature h3 { font-size: 18px; margin-bottom: 8px; }
+    .feature p { color: var(--muted); line-height: 1.5; font-size: 15px; }
+    .pricing { display:grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+    .tier { background: var(--panel); padding: 28px; border-radius: 16px; border: 1px solid transparent; }
+    .tier.featured { border-color: var(--accent); }
+    .tier h3 { font-size: 16px; color: var(--muted); margin-bottom: 8px; }
+    .tier .price { font-size: 36px; font-weight: 800; letter-spacing: -0.02em; }
+    .tier .price small { font-size: 14px; color: var(--muted); font-weight: 400; }
+    .tier ul { list-style: none; margin-top: 20px; }
+    .tier li { padding: 8px 0; color: var(--muted); font-size: 15px; border-bottom: 1px solid rgba(255,255,255,0.06); }
+    .demo {
+      margin-top: 56px;
+      background: linear-gradient(180deg, rgba(111,177,255,0.08), rgba(111,177,255,0));
+      border-radius: 24px; padding: 48px; text-align: center;
+    }
+    .demo pre {
+      text-align: left; background: #0a0a0a; padding: 24px; border-radius: 12px;
+      color: #e5e5e5; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 14px;
+      line-height: 1.7; overflow-x: auto;
+    }
+    .demo .speaker { color: var(--accent); }
+    .demo .trans { color: #a0a0a0; padding-left: 14px; }
+    footer { color: var(--muted); margin-top: 96px; font-size: 14px; display:flex; justify-content:space-between; flex-wrap: wrap; gap: 16px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <div class="logo">Lucid</div>
+      <a class="nav-cta" href="#early-access">Early access</a>
+    </nav>
+
+    <h1>Live captions, <em>in your line of sight.</em></h1>
+    <p class="lede">Real-time captions and translation rendered into your field of view on Samsung Galaxy XR, Xreal Aura, and Warby Parker × Gentle Monster Intelligent Eyewear. Built for the deaf and hard-of-hearing community first — and for anyone tired of staring at a phone to follow a conversation.</p>
+
+    <div class="cta-row">
+      <a class="btn btn-primary" href="#early-access">Join the Pro waitlist</a>
+      <a class="btn btn-ghost" href="mailto:pilots@lucid.app">University &amp; conference pilots →</a>
+    </div>
+
+    <div class="demo">
+      <pre>
+<span class="speaker">Speaker 1 ·</span> The mitochondrial inheritance pattern only shows up if both alleles are present in the maternal line.
+<span class="trans">→ El patrón de herencia mitocondrial sólo aparece si ambos alelos están en la línea materna.</span>
+
+<span class="speaker">Speaker 2 ·</span> Right — but what about the heteroplasmy threshold?
+<span class="trans">→ Correcto — pero ¿y qué pasa con el umbral de heteroplasmia?</span>
+      </pre>
+    </div>
+
+    <section>
+      <h2>Why glasses, not a phone</h2>
+      <div class="features">
+        <div class="feature">
+          <h3>Eyes up</h3>
+          <p>Captions float above the speaker. Maintain eye contact, never miss a face. Phones force you to break attention every time someone talks.</p>
+        </div>
+        <div class="feature">
+          <h3>Hands free</h3>
+          <p>Labs, kitchens, group discussions, walking conversations — anywhere you can't hold a screen, captions stay with you.</p>
+        </div>
+        <div class="feature">
+          <h3>12 languages, live</h3>
+          <p>Original speech plus translation, side by side. Powered by Gemini Live multimodal streaming.</p>
+        </div>
+        <div class="feature">
+          <h3>Custom vocabularies</h3>
+          <p>Upload course glossaries, medical terms, legal vocabulary. Stop fighting bad transcripts for the words that actually matter.</p>
+        </div>
+        <div class="feature">
+          <h3>Diarized transcripts</h3>
+          <p>Per-speaker labels with stable identities across the session. Export to text, .vtt, or your institution's Drive.</p>
+        </div>
+        <div class="feature">
+          <h3>Compliance-ready</h3>
+          <p>FERPA-aligned retention controls. SOC 2 roadmap. Transcripts default to ephemeral; you choose what to keep.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing">
+      <h2>Pricing</h2>
+      <div class="pricing">
+        <div class="tier">
+          <h3>Free</h3>
+          <div class="price">$0</div>
+          <ul>
+            <li>30 minutes / day</li>
+            <li>English captions</li>
+            <li>Phone + glasses</li>
+          </ul>
+        </div>
+        <div class="tier featured">
+          <h3>Pro</h3>
+          <div class="price">$9.99<small> / mo</small></div>
+          <ul>
+            <li>Unlimited captions</li>
+            <li>12 languages</li>
+            <li>Transcript export</li>
+            <li>Cloud sync</li>
+          </ul>
+        </div>
+        <div class="tier">
+          <h3>University</h3>
+          <div class="price">$5K<small> pilot</small></div>
+          <ul>
+            <li>5 students, 1 semester</li>
+            <li>Custom glossaries</li>
+            <li>Drive transcript export</li>
+            <li>Weekly sync &amp; case study</li>
+          </ul>
+        </div>
+        <div class="tier">
+          <h3>Enterprise</h3>
+          <div class="price">$30<small> / seat / mo</small></div>
+          <ul>
+            <li>50+ seats</li>
+            <li>SSO + admin console</li>
+            <li>Zoom/Teams/Meet</li>
+            <li>SOC 2 roadmap</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="early-access">
+      <h2>Early access</h2>
+      <p class="lede">We're onboarding 100 design-partner users and 3 paid university pilots before the fall 2026 launch of Warby Parker × Gentle Monster glasses. Email <a href="mailto:hello@lucid.app">hello@lucid.app</a>.</p>
+    </section>
+
+    <footer>
+      <div>© 2026 Lucid · Built on Android XR + Gemini Live</div>
+      <div><a href="mailto:hello@lucid.app">hello@lucid.app</a></div>
+    </footer>
+  </div>
+</body>
+</html>

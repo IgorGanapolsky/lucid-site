@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Lucid — Privacy Policy</title>
+  <style>
+    body { background:#050505; color:#fff; font-family:-apple-system,BlinkMacSystemFont,'Inter',sans-serif; max-width:760px; margin:0 auto; padding:64px 24px 96px; line-height:1.6; }
+    a { color:#6fb1ff; }
+    h1 { font-size:36px; letter-spacing:-0.02em; margin-bottom:16px; }
+    h2 { font-size:22px; margin-top:40px; margin-bottom:12px; color:#fff; }
+    h3 { font-size:16px; margin-top:24px; color:#b8b8b8; }
+    p, li { color:#d8d8d8; font-size:15px; }
+    code { background:#141414; padding:2px 6px; border-radius:4px; font-size:13px; }
+    .meta { color:#7a7a7a; font-size:13px; }
+    table { width:100%; border-collapse:collapse; margin:16px 0; font-size:14px; }
+    th, td { padding:10px; border-bottom:1px solid #1a1a1a; text-align:left; }
+    th { color:#b8b8b8; }
+  </style>
+</head>
+<body>
+
+<h1>Lucid Privacy Policy</h1>
+<p class="meta">Effective: 2026-05-19 · Last updated: 2026-05-19 · <a href="mailto:privacy@lucid.app">privacy@lucid.app</a></p>
+
+<p>Lucid (the "app", "we", "us") provides real-time captioning and translation for the deaf and hard-of-hearing community on Android XR smart glasses and Android phones. This policy describes exactly what we collect, why, how long we keep it, and how to opt out.</p>
+
+<h2>1. What we collect</h2>
+
+<table>
+  <tr><th>Data</th><th>Why</th><th>Retention</th><th>Shared with</th></tr>
+  <tr><td>Microphone audio (transient)</td><td>To transcribe speech into captions in real time.</td><td>Streamed; not stored on our servers in the free tier.</td><td>Google Gemini Live (Pro tier) or on-device Android Speech Recognizer (free tier). See §3.</td></tr>
+  <tr><td>Caption text (transient)</td><td>To display captions to you.</td><td>Held in memory during a session. Persisted to your device only if you enable session recording.</td><td>No one, unless you tap Export.</td></tr>
+  <tr><td>Custom vocabulary you upload</td><td>To improve recognition of jargon (course glossaries, medical terms).</td><td>Stored locally on your device. Sent to Gemini Live during a session.</td><td>Google Gemini Live (Pro tier only).</td></tr>
+  <tr><td>Subscription state</td><td>To know whether you have Pro features.</td><td>Cached by Google Play Billing locally.</td><td>Google Play.</td></tr>
+  <tr><td>Anonymous analytics events</td><td>Session counts, paywall funnel, crash reports. Improves the product.</td><td>PostHog free tier (1M events/month). 7-year retention by default; we override to 90 days.</td><td>PostHog (analytics).</td></tr>
+</table>
+
+<h2>2. What we do NOT collect</h2>
+
+<ul>
+  <li>We do <strong>not</strong> store audio recordings on our servers.</li>
+  <li>We do <strong>not</strong> store transcripts on our servers in the free tier or consumer Pro tier.</li>
+  <li>We do <strong>not</strong> train any model on your audio without explicit, opt-in consent.</li>
+  <li>We do <strong>not</strong> sell data to advertisers or any third party.</li>
+  <li>We do <strong>not</strong> use cross-app tracking identifiers.</li>
+</ul>
+
+<h2>3. Where your audio goes</h2>
+
+<h3>Free tier</h3>
+<p>Audio is processed by Android's built-in <code>SpeechRecognizer</code> service. On modern Pixel and Samsung devices this runs <strong>fully on-device</strong> — audio never leaves the phone. On older devices it may be processed by Google's speech-recognition service governed by Google's privacy policy.</p>
+
+<h3>Pro tier</h3>
+<p>Audio is streamed to Google's Gemini Live API for transcription, translation, and speaker labelling. Google's <a href="https://ai.google.dev/gemini-api/terms">Gemini API terms</a> govern that processing. Per those terms, audio submitted via the paid API is not used for model training. Audio is not stored by us; it is processed in transit and discarded.</p>
+
+<h3>University / Enterprise tier (roadmap)</h3>
+<p>When deployed, the university and enterprise tiers will route audio through a Lucid-operated backend proxy with a signed Data Processing Addendum (DPA) and audit trail. This proxy is roadmap; pilot deployments today use the same client-direct path as Pro until the proxy ships.</p>
+
+<h2>4. Children</h2>
+
+<p>Lucid is not designed for or directed at children under 13. We do not knowingly collect personal information from anyone under 13. If you believe a child has used Lucid, email <a href="mailto:privacy@lucid.app">privacy@lucid.app</a> and we will delete any associated data.</p>
+
+<h2>5. Your rights</h2>
+
+<ul>
+  <li><strong>Right to access</strong>: email <a href="mailto:privacy@lucid.app">privacy@lucid.app</a> with the email on your account; we will return any data we hold about you within 30 days.</li>
+  <li><strong>Right to delete</strong>: same email. We delete everything we hold, including PostHog event history.</li>
+  <li><strong>Right to opt out of analytics</strong>: Settings → Privacy → "Send anonymous usage data" off. Defaults to on.</li>
+  <li><strong>Right to opt out of crash reporting</strong>: Settings → Privacy → "Send crash reports" off. Defaults to on.</li>
+  <li><strong>Right to portability</strong>: transcripts you export are .txt or .vtt — open formats, yours forever.</li>
+</ul>
+
+<h2>6. Compliance status — be explicit</h2>
+
+<p>Lucid's current client-direct architecture is <strong>not</strong> FERPA-attested, HIPAA-compliant, or SOC 2 Type II. We will not claim otherwise. The roadmap for those compliance regimes requires the Lucid-operated backend proxy described in §3.</p>
+
+<p>If you are a covered entity (school, hospital, regulated employer) and need formal compliance, please contact <a href="mailto:pilots@lucid.app">pilots@lucid.app</a> before deploying.</p>
+
+<h2>7. Third-party services</h2>
+
+<ul>
+  <li><a href="https://ai.google.dev/gemini-api/terms">Google Gemini API</a> — speech-to-text and translation (Pro tier).</li>
+  <li><a href="https://posthog.com/privacy">PostHog</a> — product analytics.</li>
+  <li><a href="https://policies.google.com/privacy">Google Play Billing</a> — subscription management.</li>
+  <li><a href="https://policies.google.com/privacy">Google Play In-App Review</a> — review prompt.</li>
+</ul>
+
+<h2>8. Changes</h2>
+
+<p>Material changes to this policy will be announced via an in-app notice 14 days before they take effect. The "Last updated" date above will change. Continued use after a change indicates acceptance.</p>
+
+<h2>9. Contact</h2>
+
+<p>Privacy questions: <a href="mailto:privacy@lucid.app">privacy@lucid.app</a><br />
+Data deletion / access requests: <a href="mailto:privacy@lucid.app">privacy@lucid.app</a><br />
+Security incident reports: <a href="mailto:security@lucid.app">security@lucid.app</a></p>
+
+<p class="meta">This policy is provided as a Play-Store-acceptable template. Have a privacy lawyer review before relying on it in a regulated jurisdiction (EU/UK GDPR, California CCPA, etc.).</p>
+
+</body>
+</html>
